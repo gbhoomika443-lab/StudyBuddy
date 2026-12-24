@@ -1,0 +1,239 @@
+* {
+  box-sizing: border-box;
+}
+
+.welcome-page {
+  min-height: 100vh;
+  padding: 25px 7%;
+  background: linear-gradient(135deg, #f9f3ff, #eee5ff, #fceeff);
+  font-family: "Segoe UI", sans-serif;
+  color: #302044;
+  overflow: hidden;
+}
+
+.welcome-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome-logo {
+  font-size: 27px;
+  color: #8251bd;
+  font-weight: 800;
+}
+
+.welcome-nav span {
+  color: #806b96;
+}
+
+.welcome-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 35px auto;
+  min-height: 70vh;
+}
+
+.welcome-tag {
+  color: #925ac7;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.welcome-left h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.12;
+  margin: 20px 0;
+}
+
+.welcome-left h1 span {
+  color: #9862d0;
+}
+
+.welcome-description {
+  max-width: 510px;
+  color: #756582;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.welcome-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  margin: 28px 0;
+}
+
+.welcome-features div {
+  background: white;
+  padding: 14px;
+  border-radius: 13px;
+  box-shadow: 0 5px 20px #8b65a51a;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.welcome-button {
+  border: none;
+  padding: 16px 34px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #9660cf, #bd80e8);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 22px #9660cf55;
+  transition: 0.3s;
+}
+
+.welcome-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #9660cf77;
+}
+
+.welcome-button span {
+  margin-left: 12px;
+}
+
+.welcome-small-text {
+  color: #907da0;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.welcome-right {
+  display: flex;
+  justify-content: center;
+}
+
+.anime-card {
+  width: 100%;
+  max-width: 400px;
+  height: 440px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.anime-glow {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  background: #d6b6fa;
+  border-radius: 50%;
+  filter: blur(3px);
+  animation: glow 4s ease-in-out infinite alternate;
+}
+
+.anime-image {
+  width: 290px;
+  height: 350px;
+  z-index: 1;
+  overflow: hidden;
+  border-radius: 150px 150px 35px 35px;
+  border: 7px solid white;
+  box-shadow: 0 15px 45px #70518b33;
+}
+
+.anime-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floating-card {
+  position: absolute;
+  z-index: 2;
+  padding: 15px 20px;
+  border-radius: 15px;
+  background: white;
+  color: #69468a;
+  font-weight: bold;
+  box-shadow: 0 8px 25px #634b7b25;
+  animation: float 3s ease-in-out infinite;
+}
+
+.floating-top {
+  top: 50px;
+  right: -10px;
+}
+
+.floating-bottom {
+  bottom: 45px;
+  left: -20px;
+  animation-delay: 1s;
+}
+
+.welcome-footer {
+  text-align: center;
+  color: #927ca5;
+  padding: 15px;
+  font-size: 13px;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes glow {
+  from {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 750px) {
+  .welcome-page {
+    padding: 20px;
+  }
+
+  .welcome-nav span {
+    display: none;
+  }
+
+  .welcome-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .welcome-left h1 {
+    font-size: 43px;
+  }
+
+  .anime-card {
+    height: 350px;
+  }
+
+  .anime-image {
+    width: 230px;
+    height: 280px;
+  }
+
+  .anime-glow {
+    width: 250px;
+    height: 250px;
+  }
+
+  .floating-top {
+    right: 0;
+  }
+
+  .floating-bottom {
+    left: 0;
+  }
+}

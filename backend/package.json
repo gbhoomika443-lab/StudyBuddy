@@ -1,0 +1,28 @@
+{
+  "name": "studybuddy-backend",
+  "version": "1.0.0",
+  "description": "StudyBuddy backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.5",
+    "msnodesqlv8": "^6.3.1",
+    "mssql": "^12.7.13",
+    "nodemailer": "^6.9.16"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "allowScripts": {
+    "msnodesqlv8@6.3.1": true
+  }
+}
