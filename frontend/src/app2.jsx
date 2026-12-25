@@ -4,7 +4,7 @@ import "./app2.css";
 import History from "./app3";
 import { getActivities, logActivity } from "./activityHistory";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "https://studybuddy-backend-bq4g.onrender.com";
 
 function getTaskDate(value) {
   if (!value) return "";
