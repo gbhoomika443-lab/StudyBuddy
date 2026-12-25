@@ -1099,11 +1099,21 @@
   .study-brand {
     padding: 0 4px 13px;
   }
+.study-nav-label {
+  display: none;
+}
 
-  .study-nav-label,
-  .sidebar-bottom {
-    display: none;
-  }
+.sidebar-bottom {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+  padding: 8px 4px 0;
+}
+
+.sidebar-bottom > span,
+.sidebar-bottom p {
+  display: none;
+}
 
   .study-nav {
     display: flex;
