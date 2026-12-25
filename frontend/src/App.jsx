@@ -4,7 +4,7 @@ import "./App.css";
 import App2 from "./app2";
 import Welcome from "./welcome";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://studybuddy-backend-bq4g.onrender.com";
 
 function App() {
   const [gender, setGender] = useState(
